@@ -85,7 +85,7 @@ pub struct SessionManagerEngaged {
     documents: Documents,
     e_device_key: Vec<u8>,
     device_engagement: Tag24<DeviceEngagement>,
-    handover: Handover,
+    pub handover: Handover,
 }
 
 /// The initial state of the Session Manager.
